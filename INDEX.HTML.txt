@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Liga Corrupta</title>
+
+<style>
+
+body{
+background:black;
+color:white;
+font-family:Arial;
+margin:0;
+text-align:center;
+}
+
+header{
+padding:20px;
+}
+
+.logo{
+width:220px;
+}
+
+nav{
+background:#c9a24a;
+padding:12px;
+}
+
+nav a{
+color:black;
+font-weight:bold;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+section{
+padding:40px;
+}
+
+h1{
+color:#c9a24a;
+}
+
+.equipos{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+padding:30px;
+}
+
+.equipo{
+background:#111;
+padding:20px;
+border-radius:10px;
+}
+
+.equipo img{
+width:80px;
+}
+
+.tabla{
+margin:auto;
+border-collapse:collapse;
+}
+
+.tabla th, .tabla td{
+border:1px solid #555;
+padding:10px;
+}
+
+</style>
+
+<script>
+
+function mostrar(seccion){
+document.querySelectorAll("section").forEach(s=>s.style.display="none")
+document.getElementById(seccion).style.display="block"
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<img src="logo.png" class="logo">
+<h1>LIGA CORRUPTA</h1>
+<p>Est. 2023</p>
+</header>
+
+<nav>
+
+<a href="#" onclick="mostrar('inicio')">INICIO</a>
+<a href="#" onclick="mostrar('clasificacion')">CLASIFICACIÓN</a>
+<a href="#" onclick="mostrar('resultados')">RESULTADOS / CALENDARIO</a>
+<a href="#" onclick="mostrar('goleadores')">GOLEADORES</a>
+<a href="#" onclick="mostrar('equipos')">EQUIPOS</a>
+
+</nav>
+
+<section id="inicio">
+
+<h1>Bienvenidos a Liga Corrupta</h1>
+<p>Consulta clasificación, resultados, goleadores y plantillas de los equipos.</p>
+
+</section>
+
+<section id="clasificacion" style="display:none">
+
+<h1>Clasificación</h1>
+
+<p>Sube aquí tu Excel de clasificación:</p>
+
+<input type="file">
+
+</section>
+
+<section id="resultados" style="display:none">
+
+<h1>Resultados / Calendario</h1>
+
+<p>Sube aquí tu Excel de resultados:</p>
+
+<input type="file">
+
+</section>
+
+<section id="goleadores" style="display:none">
+
+<h1>Tabla de Goleadores</h1>
+
+<table class="tabla">
+
+<tr>
+<th>Pos</th>
+<th>Jugador</th>
+<th>Equipo</th>
+<th>Goles</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="equipos" style="display:none">
+
+<h1>Equipos</h1>
+
+<div class="equipos">
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/7/74/Albacete_Balompié_logo.svg">
+<p>Albacete</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/5/5e/Cultural_Leonesa_logo.svg">
+<p>Cultural Leonesa</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/5/58/Cádiz_CF_logo.svg">
+<p>Cádiz</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/3/3f/Córdoba_CF_logo.svg">
+<p>Córdoba CF</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/7/70/RC_Deportivo_La_Coruña_logo.svg">
+<p>Deportivo de la Coruña</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/3/3b/SD_Eibar_logo.svg">
+<p>Eibar</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Granada_CF_logo.svg">
+<p>Granada CF</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/5/56/SD_Huesca_logo.svg">
+<p>Huesca</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/1/15/UD_Las_Palmas_logo.svg">
+<p>Las Palmas</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/4/43/CD_Leganés_logo.svg">
+<p>Leganés</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/5/5c/Málaga_CF_logo.svg">
+<p>Málaga</p>
+</div>
+
+<div class="equipo">
+<img src="https://upload.wikimedia.org/wikipedia/en/7/7c/Real_Zaragoza_logo.svg">
+<p>Zaragoza</p>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
